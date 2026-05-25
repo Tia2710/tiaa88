@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedai Tia - Food & Drink</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>KEDAI TIA</h1>
+            <p>Food & Drink</p>
+        </header>
+
+        <section class="about-section">
+            <p><strong>Kedai Tia</strong> berdiri sejak tahun 2026, dilatarbelakangi oleh 2 pasangan yang mempunyai tekad yang sama untuk menciptakan usaha dan penghasilan dari bidang food and drink. Menyajikan beraneka ragam makanan dan minuman tradisional dan modern.</p>
+            <blockquote>
+                "Pelanggan adalah raja" — Kami mengutamakan kepuasan pelanggan dengan menyuguhkan tempat elegan, instagramable, cocok untuk melepas penat dan menjadi tempat untuk berbagi cerita.
+            </blockquote>
+        </section>
+
+        <div class="category-header">MAKANAN</div>
+        <div class="menu-container">
+            <div class="menu-item" onclick="pilihMenu('Nasi Soto', 'Rp 10.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1626804475315-9644b37a2fe4?w=200" alt="Nasi Soto">
+                <div class="menu-info"><h3 class="menu-title">Nasi Soto</h3><p class="menu-price">Rp 10.000</p></div>
+            </div>
+            <div class="menu-item" onclick="pilihMenu('Nasi Goreng', 'Rp 9.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=200" alt="Nasi Goreng">
+                <div class="menu-info"><h3 class="menu-title">Nasi Goreng spesial</h3><p class="menu-price">Rp 9.000</p></div>
+            </div>
+            <div class="menu-item" onclick="pilihMenu('Nasi Rawon', 'Rp 11.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=200" alt="Nasi Rawon">
+                <div class="menu-info"><h3 class="menu-title">Nasi Rawon</h3><p class="menu-price">Rp 11.000</p></div>
+            </div>
+            <div class="menu-item" onclick="pilihMenu('Nasi Gila', 'Rp 12.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=200" alt="Nasi Gila">
+                <div class="menu-info"><h3 class="menu-title">Nasi Gila</h3><p class="menu-price">Rp 12.000</p></div>
+            </div>
+            <div class="menu-item" onclick="pilihMenu('Nasi Lele', 'Rp 10.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=200" alt="Nasi Lele">
+                <div class="menu-info"><h3 class="menu-title">Nasi Lele</h3><p class="menu-price">Rp 10.000</p></div>
+            </div>
+            <div class="menu-item" onclick="pilihMenu('Telur Goreng', 'Rp 6.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=200" alt="Telur Goreng">
+                <div class="menu-info"><h3 class="menu-title">Telur Goreng</h3><p class="menu-price">Rp 6.000</p></div>
+            </div>
+            <div class="menu-item" onclick="pilihMenu('Ayam Goreng', 'Rp 8.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=200" alt="Ayam Goreng">
+                <div class="menu-info"><h3 class="menu-title">Ayam Goreng</h3><p class="menu-price">Rp 8.000</p></div>
+            </div>
+            <div class="menu-item" onclick="pilihMenu('Tempe', 'Rp 2.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1624462966581-bc6d768cbce5?w=200" alt="Tempe">
+                <div class="menu-info"><h3 class="menu-title">kue</h3><p class="menu-price">Rp 2.000</p></div>
+            </div>
+       
+            <div class="menu-item" onclick="pilihMenu('Nasi Putih', 'Rp 5.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1516685018646-549198525c1b?w=200" alt="Nasi Putih">
+                <div class="menu-info"><h3 class="menu-title">mie ayam</h3><p class="menu-price">Rp 10.000</p></div>
+            </div>
+        </div>
+
+        <div class="category-header">MINUMAN</div>
+        <div class="menu-container">
+            <div class="menu-item" onclick="pilihMenu('Es Teh', 'Rp 4.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=200" alt="Es Teh">
+                <div class="menu-info"><h3 class="menu-title">Es Teh</h3><p class="menu-price">Rp 4.000</p></div>
+            </div>
+            <div class="menu-item" onclick="pilihMenu('Teh Hangat', 'Rp 4.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=200" alt="Teh Hangat">
+                <div class="menu-info"><h3 class="menu-title">Teh Hangat</h3><p class="menu-price">Rp 4.000</p></div>
+            </div>
+            <div class="menu-item" onclick="pilihMenu('Es Jeruk', 'Rp 4.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=200" alt="Es Jeruk">
+                <div class="menu-info"><h3 class="menu-title">Es Jeruk</h3><p class="menu-price">Rp 4.000</p></div>
+            </div>
+            <div class="menu-item" onclick="pilihMenu('Kopi Susu', 'Rp 5.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1541658016709-82535e94bc69?w=200" alt="Kopi Susu">
+                <div class="menu-info"><h3 class="menu-title">Kopi Susu</h3><p class="menu-price">Rp 5.000</p></div>
+            </div>
+          
+            <div class="menu-item" onclick="pilihMenu('Es Oyen', 'Rp 7.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=200" alt="Es Oyen">
+                <div class="menu-info"><h3 class="menu-title">Es Oyen</h3><p class="menu-price">Rp 7.000</p></div>
+            </div>
+          
+            </div>
+          
+        <div class="category-header">JAJANAN</div>
+        <div class="menu-container">
+            <div class="menu-item" onclick="pilihMenu('Kentang', 'Rp 10.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=200" alt="Kentang">
+                <div class="menu-info"><h3 class="menu-title">Kentang</h3><p class="menu-price">Rp 10.000</p></div>
+            </div>
+            <div class="menu-item" onclick="pilihMenu('Roti Bakar', 'Rp 11.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1584776296944-ab6fb57b0bdd?w=200" alt="Roti Bakar">
+                <div class="menu-info"><h3 class="menu-title">Roti Bakar</h3><p class="menu-price">Rp 11.000</p></div>
+            </div>
+            <div class="menu-item" onclick="pilihMenu('Siomay', 'Rp 12.000')">
+                <img class="menu-img" src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=200" alt="Siomay">
+                <div class="menu-info"><h3 class="menu-title">Siomay</h3><p class="menu-price">Rp 12.000</p></div>
+            </div>
+        </div>
+
+        <div class="kontak-title">Kontak Kami</div>
+        <section class="order-section">
+            <div class="order-layout">
+                <div class="map-box">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.5588320499695!2d107.66270867455581!3d-6.943187267966779!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e7e1f7481b79%3A0x6bbf69025287e0a4!2sMargacinta%2C%20Bandung%20City%2C%20West%20Java!5e0!3m2!1sen!2sid!4v1710000000000!5m2!1sen!2sid" allowfullscreen="" loading="lazy"></iframe>
+                    <a href="Https://maps.app.goo.gl/FVnHhbPX1CaCL6EG8" target="_blank" class="maps-link-btn">📍 Buka di Google Maps</a>
+                </div>
+
+                <div class="form-box">
+                    <form id="formPemesanan" onsubmit="kirimPesanan(event)">
+                        <div class="input-group">
+                            <label>Nama :</label>
+                            <input type="text" id="nama" required placeholder="Masukkan nama Anda">
+                        </div>
+                        <div class="input-group">
+                            <label>No. Hp :</label>
+                            <input type="tel" id="nohp" required placeholder="Contoh: 08123456789">
+                        </div>
+                        <div class="input-group">
+                            <label>Pesanan :</label>
+                            <textarea id="pesanan" rows="3" required placeholder="Klik menu di atas atau tulis pesanan Anda di sini..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Kirim Pesanan</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>HOME | Tentang Kami | Menu | Kontak</p>
+            <p><strong>Alamat Lengkap:</strong> Jl. sukanagara, Kota cianjur, Jawa Barat</p>
+            <p class="copyright">Created By Kedai Tia | © Kedai Tia 2026.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
